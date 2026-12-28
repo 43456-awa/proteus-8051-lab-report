@@ -1,0 +1,16 @@
+{
+  "guard": true,
+  "allowed_dialogs": [],
+  "error_screenshot": "guard_error.png",
+  "steps": [
+    {
+      "op": "note",
+      "text": "Read-only example: no mouse or keyboard input."
+    },
+    {
+      "op": "file",
+      "path": "README.md",
+      "hash": true
+    }
+  ]
+}

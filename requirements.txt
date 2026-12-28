@@ -1,0 +1,4 @@
+# Runtime dependencies for the bundled Python scripts
+Pillow>=10.0
+python-docx>=1.1
+PyMuPDF>=1.24
